@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quahhar — Software Engineer & Machine Learning Engineer. Portfolio showcasing Python, Rust, Flutter, ML, and DevOps expertise.">
+  <meta name="author" content="Quahhar">
+
+  <title>Quahhar — Software & ML Engineer</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">quahhar</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="/me" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="/github" target="_blank" rel="noopener">GitHub</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode">
+            <!-- filled by JS -->
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-name">Quahhar</h1>
+          <p class="hero-title">Software Engineer & Machine Learning Engineer</p>
+          <p class="hero-location">Based in Nigeria</p>
+          <div class="hero-cta">
+            <a href="#about" class="btn btn-primary">About Me</a>
+            <a href="skills.html" class="btn btn-outline">Skills</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/profile.jpg" alt="Quahhar" class="profile-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="profile-placeholder" style="display:none;">Quahhar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <p class="section-label reveal">About</p>
+      <h2 class="section-title reveal">Software engineer bridging systems<br>and machine intelligence.</h2>
+
+      <div class="about-content">
+        <div class="about-text reveal">
+          <p>
+            I design and build production software across the full stack — from
+            <strong>backend APIs and system services</strong> to <strong>neural network architectures</strong>.
+            My work spans high-performance Python services, Rust systems tooling, and cross-platform
+            mobile applications built with Flutter.
+          </p>
+          <p>
+            On the machine learning side, I train and deploy models using
+            <strong>PyTorch</strong>, <strong>scikit-learn</strong>, and <strong>JAX</strong>,
+            with a focus on practical, measurable outcomes.
+          </p>
+          <p>
+            I also operate my own infrastructure: managing <strong>Ubuntu servers</strong>,
+            configuring <strong>Nginx</strong> reverse proxies, hardening <strong>DNS & firewalls</strong>,
+            and packaging everything with <strong>Docker</strong> for reproducible deployments.
+          </p>
+        </div>
+
+        <div class="about-meta">
+          <!-- Languages -->
+          <div class="sub-section reveal">
+            <h3>Languages</h3>
+            <ul class="language-list">
+              <li>
+                <span>English</span>
+                <span class="lang-level">Native / Fluent</span>
+              </li>
+              <li>
+                <span>French</span>
+                <span class="lang-level">Conversational</span>
+              </li>
+              <li>
+                <span>German</span>
+                <span class="lang-level">Conversational</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Education -->
+          <div class="sub-section reveal">
+            <h3>Education</h3>
+            <div class="edu-item">
+              <p class="edu-degree">BSc in Computer Science</p>
+              <span class="edu-status">Graduated</span>
+            </div>
+          </div>
+
+          <!-- Resume -->
+          <div class="resume-download reveal">
+            <a href="assets/resume.pdf" download class="btn btn-outline">
+              Download Resume
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Quahhar</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
